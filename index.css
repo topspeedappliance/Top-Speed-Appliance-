@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities */
+:root{
+  --brand:#d62828;
+  --brand-dark:#8b1e1e;
+}
+body { @apply bg-white text-gray-900; }
+.header-brand { color: var(--brand); }
+.btn-brand { @apply bg-[var(--brand)] text-white px-4 py-2 rounded-lg; }
